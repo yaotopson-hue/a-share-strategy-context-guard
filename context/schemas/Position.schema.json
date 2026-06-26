@@ -1,0 +1,99 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "code": {
+      "title": "Code",
+      "type": "string"
+    },
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "shares": {
+      "minimum": 0,
+      "title": "Shares",
+      "type": "integer"
+    },
+    "cost": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Cost"
+    },
+    "status": {
+      "title": "Status",
+      "type": "string"
+    },
+    "role": {
+      "title": "Role",
+      "type": "string"
+    },
+    "strategy": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Strategy"
+    },
+    "defenseLines": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Defenselines",
+      "type": "array"
+    },
+    "discipline": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Discipline",
+      "type": "array"
+    },
+    "lastTradeTime": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Lasttradetime"
+    },
+    "updatedFrom": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Updatedfrom"
+    }
+  },
+  "required": [
+    "code",
+    "name",
+    "shares",
+    "status",
+    "role",
+    "discipline"
+  ],
+  "title": "Position",
+  "type": "object"
+}

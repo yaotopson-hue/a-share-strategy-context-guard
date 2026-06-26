@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "YYYY-MM-DDTHH:MM:SS+08:00",
+  "latestDailyArchive": "memory/daily/YYYY-MM-DD_chat_archive.example.md",
+  "latestTradingDate": "YYYY-MM-DD",
+  "requiredFiles": [
+    "context/active_protocols.public.example.json",
+    "context/current_state.public.example.json",
+    "data/youzi_rotation_log.public.example.json"
+  ],
+  "notes": [
+    "Public example manifest. Do not store real account or chat archives in public repos."
+  ]
+}

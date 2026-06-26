@@ -1,0 +1,2 @@
+decision_id,date,symbol,trigger_type,price,position_qty,avg_cost,planned_action,action_taken,rule_followed,emotion,emotion_score,confidence_score,urgency_score,thesis_status,trigger_rule,reason,outcome_5d_pct,outcome_20d_pct,notes
+D001,2026-01-02,EXAMPLE,entry,10.00,0,0,buy,buy,yes,calm,3,7,4,intact,站上计划买入位,示例：复制本文件后删除这一行,0,0,

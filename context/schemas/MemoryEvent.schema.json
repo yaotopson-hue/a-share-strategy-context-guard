@@ -1,0 +1,85 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "eventId": {
+      "title": "Eventid",
+      "type": "string"
+    },
+    "time": {
+      "title": "Time",
+      "type": "string"
+    },
+    "type": {
+      "title": "Type",
+      "type": "string"
+    },
+    "source": {
+      "title": "Source",
+      "type": "string"
+    },
+    "confidence": {
+      "title": "Confidence",
+      "type": "string"
+    },
+    "requiresHumanReview": {
+      "title": "Requireshumanreview",
+      "type": "boolean"
+    },
+    "content": {
+      "title": "Content"
+    },
+    "effects": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Effects",
+      "type": "array"
+    },
+    "writtenTo": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Writtento",
+      "type": "array"
+    },
+    "relatedSymbols": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Relatedsymbols",
+      "type": "array"
+    },
+    "relatedThemes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Relatedthemes",
+      "type": "array"
+    },
+    "processedAt": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Processedat"
+    }
+  },
+  "required": [
+    "eventId",
+    "time",
+    "type",
+    "source",
+    "confidence",
+    "requiresHumanReview",
+    "content",
+    "effects",
+    "writtenTo"
+  ],
+  "title": "MemoryEvent",
+  "type": "object"
+}

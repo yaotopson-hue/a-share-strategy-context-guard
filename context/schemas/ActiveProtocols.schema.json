@@ -1,0 +1,94 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "title": "Schemaversion",
+      "type": "string"
+    },
+    "updatedAt": {
+      "title": "Updatedat",
+      "type": "string"
+    },
+    "intentReadRequirements": {
+      "additionalProperties": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "title": "Intentreadrequirements",
+      "type": "object"
+    },
+    "realtimeRequiredIntents": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Realtimerequiredintents",
+      "type": "array"
+    },
+    "intradayScanRequired": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Intradayscanrequired",
+      "type": "array"
+    },
+    "youziRadarRequired": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Youziradarrequired",
+      "type": "array"
+    },
+    "tradeEntryGateRequired": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Tradeentrygaterequired",
+      "type": "array"
+    },
+    "mustRememberEvents": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Mustrememberevents",
+      "type": "array"
+    },
+    "writePolicy": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Writepolicy",
+      "type": "object"
+    },
+    "answerChecklistText": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Answerchecklisttext",
+      "type": "object"
+    },
+    "dashboardPolicy": {
+      "additionalProperties": true,
+      "title": "Dashboardpolicy",
+      "type": "object"
+    },
+    "promotedRules": {
+      "items": {},
+      "title": "Promotedrules",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "updatedAt",
+    "intentReadRequirements",
+    "intradayScanRequired",
+    "youziRadarRequired",
+    "tradeEntryGateRequired",
+    "mustRememberEvents",
+    "writePolicy"
+  ],
+  "title": "ActiveProtocols",
+  "type": "object"
+}

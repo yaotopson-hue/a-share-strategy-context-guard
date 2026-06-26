@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "YYYY-MM-DDTHH:MM:SS+08:00",
+  "tradingDate": "YYYY-MM-DD",
+  "sourcePriority": [
+    "user_current_turn_explicit_input",
+    "context/current_state.public.example.json",
+    "latest_daily_archive",
+    "data/youzi_rotation_log.public.example.json"
+  ],
+  "positions": [
+    {
+      "code": "000000",
+      "name": "Example Holding",
+      "shares": 100,
+      "cost": 10.0,
+      "status": "active",
+      "role": "example strategy trial position",
+      "strategy": "mainline_midcap_trial",
+      "defenseLines": [
+        "example invalidation line",
+        "example average price support"
+      ],
+      "discipline": [
+        "do not add without passing the five gates",
+        "reduce risk if invalidation is triggered"
+      ],
+      "lastTradeTime": "YYYY-MM-DD HH:MM:SS",
+      "updatedFrom": "public_example"
+    }
+  ],
+  "clearedAnchors": [
+    {
+      "code": "000001",
+      "name": "Example Cleared Anchor",
+      "status": "cleared",
+      "role": "example observation anchor",
+      "discipline": [
+        "not a current holding",
+        "new trade requires a fresh entry gate"
+      ],
+      "lastTradeTime": "YYYY-MM-DD HH:MM:SS"
+    }
+  ],
+  "activeMainLines": [
+    "AI hardware",
+    "PCB/CCL",
+    "packaging/storage",
+    "electronic cloth/glass fiber",
+    "display panel/glass substrate"
+  ],
+  "youziWatch": [
+    {
+      "theme": "Example Hot-Money Theme",
+      "reason": "front-row limit-up plus capacity anchor abnormal move",
+      "status": "watch",
+      "anchors": [
+        "000002 Example Leader",
+        "000003 Example Capacity Anchor"
+      ]
+    }
+  ],
+  "tomorrowValidation": [
+    "09:35-09:45 validation for example main line",
+    "capacity anchor must hold support after gap open"
+  ],
+  "mustNot": [
+    "do not revenge trade",
+    "do not turn a trial trade into a trend fantasy",
+    "do not chase without trigger and invalidation"
+  ]
+}

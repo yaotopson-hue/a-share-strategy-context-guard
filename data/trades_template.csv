@@ -1,0 +1,2 @@
+date,symbol,side,quantity,price,fee,decision_id,notes
+2026-01-02,EXAMPLE,buy,100,10.00,1.00,D001,示例：复制本文件后删除这一行

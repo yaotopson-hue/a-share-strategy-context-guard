@@ -1,0 +1,256 @@
+{
+  "$defs": {
+    "ClearedAnchor": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "role": {
+          "title": "Role",
+          "type": "string"
+        },
+        "discipline": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Discipline",
+          "type": "array"
+        },
+        "lastTradeTime": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lasttradetime"
+        }
+      },
+      "required": [
+        "code",
+        "name",
+        "status",
+        "role"
+      ],
+      "title": "ClearedAnchor",
+      "type": "object"
+    },
+    "Position": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "shares": {
+          "minimum": 0,
+          "title": "Shares",
+          "type": "integer"
+        },
+        "cost": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cost"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "role": {
+          "title": "Role",
+          "type": "string"
+        },
+        "strategy": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Strategy"
+        },
+        "defenseLines": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Defenselines",
+          "type": "array"
+        },
+        "discipline": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Discipline",
+          "type": "array"
+        },
+        "lastTradeTime": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lasttradetime"
+        },
+        "updatedFrom": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Updatedfrom"
+        }
+      },
+      "required": [
+        "code",
+        "name",
+        "shares",
+        "status",
+        "role",
+        "discipline"
+      ],
+      "title": "Position",
+      "type": "object"
+    },
+    "YouziWatchItem": {
+      "additionalProperties": false,
+      "properties": {
+        "theme": {
+          "title": "Theme",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "anchors": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Anchors",
+          "type": "array"
+        }
+      },
+      "required": [
+        "theme",
+        "reason",
+        "status"
+      ],
+      "title": "YouziWatchItem",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "title": "Schemaversion",
+      "type": "string"
+    },
+    "updatedAt": {
+      "title": "Updatedat",
+      "type": "string"
+    },
+    "tradingDate": {
+      "title": "Tradingdate",
+      "type": "string"
+    },
+    "sourcePriority": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Sourcepriority",
+      "type": "array"
+    },
+    "positions": {
+      "items": {
+        "$ref": "#/$defs/Position"
+      },
+      "title": "Positions",
+      "type": "array"
+    },
+    "clearedAnchors": {
+      "items": {
+        "$ref": "#/$defs/ClearedAnchor"
+      },
+      "title": "Clearedanchors",
+      "type": "array"
+    },
+    "activeMainLines": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Activemainlines",
+      "type": "array"
+    },
+    "youziWatch": {
+      "items": {
+        "$ref": "#/$defs/YouziWatchItem"
+      },
+      "title": "Youziwatch",
+      "type": "array"
+    },
+    "tomorrowValidation": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Tomorrowvalidation",
+      "type": "array"
+    },
+    "mustNot": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Mustnot",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "updatedAt",
+    "tradingDate",
+    "positions",
+    "activeMainLines",
+    "mustNot"
+  ],
+  "title": "CurrentState",
+  "type": "object"
+}

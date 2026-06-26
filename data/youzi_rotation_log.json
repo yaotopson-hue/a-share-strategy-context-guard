@@ -1,0 +1,33 @@
+{
+  "updatedAt": "YYYY-MM-DD",
+  "latestTradingDate": "YYYY-MM-DD",
+  "scoringMethod": {
+    "scoreRange": "0-100",
+    "note": "Public example only. Replace with non-sensitive market observations."
+  },
+  "records": [
+    {
+      "date": "YYYY-MM-DD",
+      "marketMood": "Example weak market with localized hot-money rotation",
+      "mainAttack": [
+        "Example Theme A"
+      ],
+      "weakening": [
+        "Example Theme B"
+      ],
+      "themes": [
+        {
+          "name": "Example Theme A",
+          "score": 78,
+          "status": "strong attack",
+          "limitUpCount": 3,
+          "leaderStocks": [
+            "Example Leader",
+            "Example Capacity Anchor"
+          ],
+          "note": "Use realtime data before publishing market judgments."
+        }
+      ]
+    }
+  ]
+}

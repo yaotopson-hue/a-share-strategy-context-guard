@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "YYYY-MM-DDTHH:MM:SS+08:00",
+  "intentReadRequirements": {
+    "intraday_market_scan": [
+      "context/active_protocols.public.example.json",
+      "context/current_state.public.example.json",
+      "data/youzi_rotation_log.public.example.json"
+    ],
+    "youzi_radar": [
+      "context/active_protocols.public.example.json",
+      "context/current_state.public.example.json",
+      "data/youzi_rotation_log.public.example.json"
+    ],
+    "trade_entry_gate": [
+      "context/active_protocols.public.example.json",
+      "context/current_state.public.example.json"
+    ],
+    "position_review": [
+      "context/active_protocols.public.example.json",
+      "context/current_state.public.example.json"
+    ],
+    "trade_record": [
+      "context/active_protocols.public.example.json",
+      "context/current_state.public.example.json"
+    ],
+    "daily_review": [
+      "context/active_protocols.public.example.json",
+      "context/current_state.public.example.json",
+      "data/youzi_rotation_log.public.example.json"
+    ],
+    "dashboard_update": [
+      "context/current_state.public.example.json",
+      "data/youzi_rotation_log.public.example.json"
+    ]
+  },
+  "realtimeRequiredIntents": [
+    "intraday_market_scan",
+    "youzi_radar",
+    "trade_entry_gate",
+    "position_review"
+  ],
+  "intradayScanRequired": [
+    "composite_stock_selection_five_gates",
+    "current_positions",
+    "position_discipline",
+    "market_environment_gate",
+    "us_market_and_news_transmission_gate",
+    "sector_heat_gate",
+    "capital_structure_gate",
+    "individual_entry_gate",
+    "full_market_capacity_anchor_abnormal_move",
+    "display_panel_glass_substrate_extension_chain",
+    "watchlist_with_trigger_invalid_position"
+  ],
+  "youziRadarRequired": [
+    "composite_stock_selection_five_gates",
+    "industry_rank",
+    "concept_rank",
+    "limit_up_and_continue_board",
+    "failed_limit_up_rate",
+    "local_theme_front_row_limit_up",
+    "capacity_anchor_abnormal_move",
+    "display_panel_capacity_anchors",
+    "weak_market_new_branch_identification",
+    "candidate_trigger_invalid_position"
+  ],
+  "tradeEntryGateRequired": [
+    "composite_stock_selection_five_gates",
+    "market_environment_gate",
+    "us_market_and_news_transmission_gate",
+    "sector_heat_gate",
+    "capital_structure_gate",
+    "individual_entry_gate",
+    "trigger_price",
+    "invalid_price",
+    "position_size",
+    "emotion_risk_check"
+  ],
+  "mustRememberEvents": [
+    "user_points_out_missed_theme",
+    "new_trade_execution",
+    "new_stop_loss_rule",
+    "new_radar_rule",
+    "new_emotion_risk",
+    "tomorrow_validation_point",
+    "position_discipline_change"
+  ],
+  "writePolicy": {
+    "user_explicit_trade_execution": "auto_write",
+    "user_explicit_position_change": "auto_write",
+    "user_explicit_new_rule": "pending_then_confirm",
+    "agent_inferred_market_view": "archive_only",
+    "agent_inferred_rule": "do_not_promote_without_user_confirmation"
+  },
+  "answerChecklistText": {
+    "positions": "List current position discipline first",
+    "youziRadar": "Scan sector ranks, front-row limit-ups, capacity anchors, and candidate triggers",
+    "candidateOutput": "Output 1-3 candidates with trigger, invalidation, and position size",
+    "realtimeCaution": "Use realtime data before stating realtime capital flow"
+  },
+  "dashboardPolicy": {
+    "dashboardIsFactSource": false,
+    "factSource": "context/current_state.public.example.json",
+    "stalePositionWarning": true
+  },
+  "promotedRules": [
+    {
+      "ruleName": "Composite Stock Selection Five Gates",
+      "requirements": [
+        "Market environment -> US/news transmission -> sector heat -> capital structure -> individual entry -> position discipline",
+        "Technical setup only decides how to enter; it cannot decide what to buy alone",
+        "Weak markets reduce position size and downgrade hot-money trades",
+        "Direction valid does not mean entry valid; always define trigger, invalidation, and max size"
+      ]
+    }
+  ]
+}

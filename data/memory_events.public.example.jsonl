@@ -1,0 +1,1 @@
+{"eventId":"example-event","time":"YYYY-MM-DD HH:MM:SS","type":"new_radar_rule","source":"public_example","confidence":"confirmed","requiresHumanReview":false,"relatedSymbols":["000000"],"relatedThemes":["example"],"content":{"ruleName":"Example rule"},"effects":["append_memory_event"],"writtenTo":["data/memory_events.public.example.jsonl"]}

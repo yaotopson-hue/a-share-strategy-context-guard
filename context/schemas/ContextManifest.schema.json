@@ -1,0 +1,83 @@
+{
+  "$defs": {
+    "HealthcheckSnapshot": {
+      "additionalProperties": false,
+      "properties": {
+        "time": {
+          "title": "Time",
+          "type": "string"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "warnings": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Warnings",
+          "type": "array"
+        }
+      },
+      "required": [
+        "time",
+        "status"
+      ],
+      "title": "HealthcheckSnapshot",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "title": "Schemaversion",
+      "type": "string"
+    },
+    "updatedAt": {
+      "title": "Updatedat",
+      "type": "string"
+    },
+    "latestDailyArchive": {
+      "title": "Latestdailyarchive",
+      "type": "string"
+    },
+    "latestTradingDate": {
+      "title": "Latesttradingdate",
+      "type": "string"
+    },
+    "requiredFiles": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Requiredfiles",
+      "type": "array"
+    },
+    "lastHealthcheck": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/HealthcheckSnapshot"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "notes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Notes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "updatedAt",
+    "latestDailyArchive",
+    "latestTradingDate",
+    "requiredFiles"
+  ],
+  "title": "ContextManifest",
+  "type": "object"
+}

@@ -1,0 +1,9 @@
+decision_id,date,symbol,trigger_type,price,position_qty,avg_cost,planned_action,action_taken,rule_followed,emotion,emotion_score,confidence_score,urgency_score,thesis_status,trigger_rule,reason,outcome_5d_pct,outcome_20d_pct,notes
+D001,2026-05-01,AAA,entry,10.00,0,0,buy,buy,yes,calm,3,7,4,intact,突破 10 元并放量,按计划买入,2,-8,
+D002,2026-05-07,AAA,low_add,9.20,1000,10.00,add,no_action,no,fear,8,4,7,intact,回撤到 9.20 且逻辑未变,害怕继续跌没有补仓,5,-6,事后发现没有按补仓计划执行
+D003,2026-05-15,AAA,stop_loss,9.00,1000,10.00,sell,no_action,no,hope,9,3,8,broken,跌破 9.00,希望反弹没有卖,-4,-12,亏损扩大
+D004,2026-05-24,AAA,stop_loss,8.60,1000,10.00,sell,sell,yes,stress,7,5,9,broken,重新触发风险上限,最终退出,0,0,比原计划晚
+D005,2026-05-03,BBB,entry,20.00,0,0,buy,buy,yes,calm,2,8,3,intact,回踩 20 日线,按计划买入,8,12,
+D006,2026-05-13,BBB,take_profit,23.00,800,20.00,trim,no_action,no,greed,7,6,8,intact,达到第一止盈位,想等更高没有卖,-3,-1,利润回撤
+D007,2026-05-18,BBB,take_profit,24.00,800,20.00,trim,trim,yes,calm,4,7,5,intact,再次达到止盈位,执行部分止盈,0,0,
+D008,2026-05-28,BBB,trailing_stop,22.20,500,20.00,sell,sell,yes,calm,4,6,6,intact,跌破移动止盈线,执行移动止盈,0,0,
